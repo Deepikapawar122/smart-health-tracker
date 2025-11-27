@@ -1,0 +1,183 @@
+[debug] [2025-11-16T11:25:36.181Z] ----------------------------------------------------------------------
+[debug] [2025-11-16T11:25:36.187Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\user\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-11-16T11:25:36.188Z] CLI Version:   14.24.1
+[debug] [2025-11-16T11:25:36.188Z] Platform:      win32
+[debug] [2025-11-16T11:25:36.189Z] Node Version:  v22.19.0
+[debug] [2025-11-16T11:25:36.190Z] Time:          Sun Nov 16 2025 16:55:36 GMT+0530 (India Standard Time)
+[debug] [2025-11-16T11:25:36.191Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-16T11:25:36.643Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-16T11:25:36.643Z] > authorizing via signed-in user (deepikapawar381@gmail.com)
+[debug] [2025-11-16T11:25:36.644Z] [iam] checking project smart-health-tracker-2b2a9 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-11-16T11:25:36.645Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:36.645Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:36.647Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-health-tracker-2b2a9:testIamPermissions [none]
+[debug] [2025-11-16T11:25:36.651Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-health-tracker-2b2a9:testIamPermissions x-goog-quota-user=projects/smart-health-tracker-2b2a9
+[debug] [2025-11-16T11:25:36.652Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-health-tracker-2b2a9:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-16T11:25:38.371Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-health-tracker-2b2a9:testIamPermissions 200
+[debug] [2025-11-16T11:25:38.371Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-health-tracker-2b2a9:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-16T11:25:38.373Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:38.373Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:38.374Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/smart-health-tracker-2b2a9 [none]
+[debug] [2025-11-16T11:25:40.522Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/smart-health-tracker-2b2a9 200
+[debug] [2025-11-16T11:25:40.523Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/smart-health-tracker-2b2a9 {"projectId":"smart-health-tracker-2b2a9","projectNumber":"1080529739459","displayName":"Smart Health Tracker","name":"projects/smart-health-tracker-2b2a9","resources":{"hostingSite":"smart-health-tracker-2b2a9"},"state":"ACTIVE","etag":"1_5b5d1edf-bc2d-491c-8eea-24293d06bc3b"}
+[info] 
+[info] === Deploying to 'smart-health-tracker-2b2a9'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-11-16T11:25:40.544Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:40.545Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:40.545Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions [none]
+[debug] [2025-11-16T11:25:40.545Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-11-16T11:25:44.642Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions 200
+[debug] [2025-11-16T11:25:44.642Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions {"name":"projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[smart-health-tracker-2b2a9]: beginning deploy... 
+[info] i  hosting[smart-health-tracker-2b2a9]: found 14 files in build 
+[debug] [2025-11-16T11:25:44.793Z] [hosting] uploading with 200 concurrency
+[debug] [2025-11-16T11:25:44.795Z] [hosting] hash cache [YnVpbGQ] not populated
+[debug] [2025-11-16T11:25:45.960Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:45.964Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:45.971Z] [hosting] hash cache [YnVpbGQ] stored for 14 files
+[debug] [2025-11-16T11:25:45.971Z] [hosting][hash queue][FINAL] {"max":1156,"min":27,"avg":118,"active":0,"complete":14,"success":14,"errored":0,"retried":0,"total":14,"elapsed":1173}
+[debug] [2025-11-16T11:25:45.972Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04:populateFiles [none]
+[debug] [2025-11-16T11:25:45.972Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04:populateFiles {"files":{"/robots.txt":"bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49","/manifest.json":"ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c","/index.html":"6be0ded985d05a1dd2731435a75176f4419b5b37d88c633b3850e0853504963c","/asset-manifest.json":"5d048d90e84c51113b02f4b958e19d22ca7087cabfe98257ccccaab3b820e3e9","/static/js/main.1e704a01.js.LICENSE.txt":"17c8492da220b42f317835534d6d32091c52e0910149bf0db4b00b3bd95bffbe","/static/js/488.991f87a3.chunk.js.map":"a0a3cf525648e86996d0e8d0d238a18b9cf84858daa94e3f7d8336c5c65f7763","/static/js/488.991f87a3.chunk.js":"49a8483041820ea826bb6df9e5fbe9ba4668742900fbf2ddd17135938ffcfb34","/static/css/main.e28b6728.css.map":"fdaa3374e0f2294c6b1a1a273d95b70de10da709fc385d0e066240bb3940a816","/static/css/main.e28b6728.css":"35415ba0f16dfb6602a05b5a51ebc8e58351226d8bb8216937ea847db2ce5600","/logo192.png":"79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0","/favicon.ico":"27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d","/logo512.png":"212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d","/static/js/main.1e704a01.js":"5cd00ea4177a6d7a475a598e3f7be5503dd6967f88d6013503425a9b5b64727f","/static/js/main.1e704a01.js.map":"c9af121a6853feb1d675cc21c4f7a524ea71c459dff52cd014aa8c7f33256a4c"}}
+[debug] [2025-11-16T11:25:46.470Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04:populateFiles 200
+[debug] [2025-11-16T11:25:46.470Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04:populateFiles {"uploadRequiredHashes":["27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d","ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c","49a8483041820ea826bb6df9e5fbe9ba4668742900fbf2ddd17135938ffcfb34","79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0","212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d","a0a3cf525648e86996d0e8d0d238a18b9cf84858daa94e3f7d8336c5c65f7763","5cd00ea4177a6d7a475a598e3f7be5503dd6967f88d6013503425a9b5b64727f","17c8492da220b42f317835534d6d32091c52e0910149bf0db4b00b3bd95bffbe","c9af121a6853feb1d675cc21c4f7a524ea71c459dff52cd014aa8c7f33256a4c","6be0ded985d05a1dd2731435a75176f4419b5b37d88c633b3850e0853504963c","5d048d90e84c51113b02f4b958e19d22ca7087cabfe98257ccccaab3b820e3e9","bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49","fdaa3374e0f2294c6b1a1a273d95b70de10da709fc385d0e066240bb3940a816","35415ba0f16dfb6602a05b5a51ebc8e58351226d8bb8216937ea847db2ce5600"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files"}
+[debug] [2025-11-16T11:25:46.473Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.473Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.475Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.475Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.476Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.476Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.477Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.478Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.480Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.480Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.482Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.482Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.483Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.483Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.483Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.484Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.484Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.484Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.485Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.485Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.486Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.486Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.486Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.487Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.488Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.488Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.489Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.489Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:46.490Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d [none]
+[debug] [2025-11-16T11:25:46.490Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d [stream]
+[debug] [2025-11-16T11:25:46.494Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c [none]
+[debug] [2025-11-16T11:25:46.495Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c [stream]
+[debug] [2025-11-16T11:25:46.502Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/49a8483041820ea826bb6df9e5fbe9ba4668742900fbf2ddd17135938ffcfb34 [none]
+[debug] [2025-11-16T11:25:46.502Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/49a8483041820ea826bb6df9e5fbe9ba4668742900fbf2ddd17135938ffcfb34 [stream]
+[debug] [2025-11-16T11:25:46.506Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0 [none]
+[debug] [2025-11-16T11:25:46.506Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0 [stream]
+[debug] [2025-11-16T11:25:46.511Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d [none]
+[debug] [2025-11-16T11:25:46.511Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d [stream]
+[debug] [2025-11-16T11:25:46.520Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/a0a3cf525648e86996d0e8d0d238a18b9cf84858daa94e3f7d8336c5c65f7763 [none]
+[debug] [2025-11-16T11:25:46.520Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/a0a3cf525648e86996d0e8d0d238a18b9cf84858daa94e3f7d8336c5c65f7763 [stream]
+[debug] [2025-11-16T11:25:46.523Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5cd00ea4177a6d7a475a598e3f7be5503dd6967f88d6013503425a9b5b64727f [none]
+[debug] [2025-11-16T11:25:46.523Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5cd00ea4177a6d7a475a598e3f7be5503dd6967f88d6013503425a9b5b64727f [stream]
+[debug] [2025-11-16T11:25:46.526Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/17c8492da220b42f317835534d6d32091c52e0910149bf0db4b00b3bd95bffbe [none]
+[debug] [2025-11-16T11:25:46.526Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/17c8492da220b42f317835534d6d32091c52e0910149bf0db4b00b3bd95bffbe [stream]
+[debug] [2025-11-16T11:25:46.537Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/c9af121a6853feb1d675cc21c4f7a524ea71c459dff52cd014aa8c7f33256a4c [none]
+[debug] [2025-11-16T11:25:46.537Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/c9af121a6853feb1d675cc21c4f7a524ea71c459dff52cd014aa8c7f33256a4c [stream]
+[debug] [2025-11-16T11:25:46.541Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/6be0ded985d05a1dd2731435a75176f4419b5b37d88c633b3850e0853504963c [none]
+[debug] [2025-11-16T11:25:46.541Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/6be0ded985d05a1dd2731435a75176f4419b5b37d88c633b3850e0853504963c [stream]
+[debug] [2025-11-16T11:25:46.544Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5d048d90e84c51113b02f4b958e19d22ca7087cabfe98257ccccaab3b820e3e9 [none]
+[debug] [2025-11-16T11:25:46.545Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5d048d90e84c51113b02f4b958e19d22ca7087cabfe98257ccccaab3b820e3e9 [stream]
+[debug] [2025-11-16T11:25:46.551Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49 [none]
+[debug] [2025-11-16T11:25:46.551Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49 [stream]
+[debug] [2025-11-16T11:25:46.554Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/fdaa3374e0f2294c6b1a1a273d95b70de10da709fc385d0e066240bb3940a816 [none]
+[debug] [2025-11-16T11:25:46.554Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/fdaa3374e0f2294c6b1a1a273d95b70de10da709fc385d0e066240bb3940a816 [stream]
+[debug] [2025-11-16T11:25:46.557Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/35415ba0f16dfb6602a05b5a51ebc8e58351226d8bb8216937ea847db2ce5600 [none]
+[debug] [2025-11-16T11:25:46.558Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/35415ba0f16dfb6602a05b5a51ebc8e58351226d8bb8216937ea847db2ce5600 [stream]
+[debug] [2025-11-16T11:25:46.567Z] [hosting][populate queue][FINAL] {"max":529,"min":529,"avg":529,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":606}
+[debug] [2025-11-16T11:25:46.569Z] [hosting] uploads queued: 14
+[debug] [2025-11-16T11:25:48.020Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0 200
+[debug] [2025-11-16T11:25:48.021Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0 [stream]
+[debug] [2025-11-16T11:25:48.066Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/35415ba0f16dfb6602a05b5a51ebc8e58351226d8bb8216937ea847db2ce5600 200
+[debug] [2025-11-16T11:25:48.067Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/35415ba0f16dfb6602a05b5a51ebc8e58351226d8bb8216937ea847db2ce5600 [stream]
+[debug] [2025-11-16T11:25:48.136Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49 200
+[debug] [2025-11-16T11:25:48.136Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49 [stream]
+[debug] [2025-11-16T11:25:48.222Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c 200
+[debug] [2025-11-16T11:25:48.223Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c [stream]
+[debug] [2025-11-16T11:25:48.333Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d 200
+[debug] [2025-11-16T11:25:48.334Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d [stream]
+[debug] [2025-11-16T11:25:48.386Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5d048d90e84c51113b02f4b958e19d22ca7087cabfe98257ccccaab3b820e3e9 200
+[debug] [2025-11-16T11:25:48.387Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5d048d90e84c51113b02f4b958e19d22ca7087cabfe98257ccccaab3b820e3e9 [stream]
+[debug] [2025-11-16T11:25:48.433Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/6be0ded985d05a1dd2731435a75176f4419b5b37d88c633b3850e0853504963c 200
+[debug] [2025-11-16T11:25:48.433Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/6be0ded985d05a1dd2731435a75176f4419b5b37d88c633b3850e0853504963c [stream]
+[debug] [2025-11-16T11:25:48.625Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/a0a3cf525648e86996d0e8d0d238a18b9cf84858daa94e3f7d8336c5c65f7763 200
+[debug] [2025-11-16T11:25:48.625Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/a0a3cf525648e86996d0e8d0d238a18b9cf84858daa94e3f7d8336c5c65f7763 [stream]
+[debug] [2025-11-16T11:25:48.667Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/49a8483041820ea826bb6df9e5fbe9ba4668742900fbf2ddd17135938ffcfb34 200
+[debug] [2025-11-16T11:25:48.667Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/49a8483041820ea826bb6df9e5fbe9ba4668742900fbf2ddd17135938ffcfb34 [stream]
+[debug] [2025-11-16T11:25:48.679Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/17c8492da220b42f317835534d6d32091c52e0910149bf0db4b00b3bd95bffbe 200
+[debug] [2025-11-16T11:25:48.679Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/17c8492da220b42f317835534d6d32091c52e0910149bf0db4b00b3bd95bffbe [stream]
+[debug] [2025-11-16T11:25:48.792Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/fdaa3374e0f2294c6b1a1a273d95b70de10da709fc385d0e066240bb3940a816 200
+[debug] [2025-11-16T11:25:48.792Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/fdaa3374e0f2294c6b1a1a273d95b70de10da709fc385d0e066240bb3940a816 [stream]
+[debug] [2025-11-16T11:25:48.991Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d 200
+[debug] [2025-11-16T11:25:48.991Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d [stream]
+[debug] [2025-11-16T11:25:49.101Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5cd00ea4177a6d7a475a598e3f7be5503dd6967f88d6013503425a9b5b64727f 200
+[debug] [2025-11-16T11:25:49.101Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/5cd00ea4177a6d7a475a598e3f7be5503dd6967f88d6013503425a9b5b64727f [stream]
+[debug] [2025-11-16T11:25:56.677Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/c9af121a6853feb1d675cc21c4f7a524ea71c459dff52cd014aa8c7f33256a4c 200
+[debug] [2025-11-16T11:25:56.678Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04/files/c9af121a6853feb1d675cc21c4f7a524ea71c459dff52cd014aa8c7f33256a4c [stream]
+[debug] [2025-11-16T11:25:56.678Z] [hosting][upload queue][FINAL] {"max":10194,"min":1545,"avg":2600.1428571428573,"active":0,"complete":14,"success":14,"errored":0,"retried":0,"total":14,"elapsed":10207}
+[info] +  hosting[smart-health-tracker-2b2a9]: file upload complete 
+[debug] [2025-11-16T11:25:56.681Z] [hosting] deploy completed after 12007ms
+[debug] [2025-11-16T11:25:56.681Z] [
+  {
+    "config": {
+      "public": "build",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "smart-health-tracker-2b2a9"
+    },
+    "version": "projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04"
+  }
+]
+[info] i  hosting[smart-health-tracker-2b2a9]: finalizing version... 
+[debug] [2025-11-16T11:25:56.687Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:56.688Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:56.688Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04 updateMask=status%2Cconfig
+[debug] [2025-11-16T11:25:56.688Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04 {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2025-11-16T11:25:57.706Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04 200
+[debug] [2025-11-16T11:25:57.706Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04 {"name":"projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2025-11-16T11:25:43.667349Z","createUser":{"email":"deepikapawar381@gmail.com"},"finalizeTime":"2025-11-16T11:25:57.668535Z","finalizeUser":{"email":"deepikapawar381@gmail.com"}}
+[debug] [2025-11-16T11:25:57.706Z] [hosting] finalized version for smart-health-tracker-2b2a9:[object Object]
+[info] +  hosting[smart-health-tracker-2b2a9]: version finalized 
+[info] i  hosting[smart-health-tracker-2b2a9]: releasing new version... 
+[debug] [2025-11-16T11:25:57.713Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:57.713Z] Checked if tokens are valid: true, expires at: 1763295435983
+[debug] [2025-11-16T11:25:57.713Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/channels/live/releases versionName=projects%2F1080529739459%2Fsites%2Fsmart-health-tracker-2b2a9%2Fversions%2F74e81d73a34f3c04
+[debug] [2025-11-16T11:25:57.714Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/channels/live/releases {}
+[debug] [2025-11-16T11:25:58.522Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/channels/live/releases 200
+[debug] [2025-11-16T11:25:58.522Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-health-tracker-2b2a9/channels/live/releases {"name":"projects/1080529739459/sites/smart-health-tracker-2b2a9/channels/live/releases/1763292357844000","version":{"name":"projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2025-11-16T11:25:43.667349Z","createUser":{"email":"deepikapawar381@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLC8bIGAjAIm0JVnAe5sMIieSGRonWJj592FWrL6C77W2xqcg=mo"},"finalizeTime":"2025-11-16T11:25:57.668535Z","finalizeUser":{"email":"deepikapawar381@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLC8bIGAjAIm0JVnAe5sMIieSGRonWJj592FWrL6C77W2xqcg=mo"}},"type":"DEPLOY","releaseTime":"2025-11-16T11:25:57.844Z","releaseUser":{"email":"deepikapawar381@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLC8bIGAjAIm0JVnAe5sMIieSGRonWJj592FWrL6C77W2xqcg=mo"}}
+[debug] [2025-11-16T11:25:58.522Z] [hosting] release: {"name":"projects/1080529739459/sites/smart-health-tracker-2b2a9/channels/live/releases/1763292357844000","version":{"name":"projects/1080529739459/sites/smart-health-tracker-2b2a9/versions/74e81d73a34f3c04","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2025-11-16T11:25:43.667349Z","createUser":{"email":"deepikapawar381@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLC8bIGAjAIm0JVnAe5sMIieSGRonWJj592FWrL6C77W2xqcg=mo"},"finalizeTime":"2025-11-16T11:25:57.668535Z","finalizeUser":{"email":"deepikapawar381@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLC8bIGAjAIm0JVnAe5sMIieSGRonWJj592FWrL6C77W2xqcg=mo"}},"type":"DEPLOY","releaseTime":"2025-11-16T11:25:57.844Z","releaseUser":{"email":"deepikapawar381@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLC8bIGAjAIm0JVnAe5sMIieSGRonWJj592FWrL6C77W2xqcg=mo"}}
+[info] +  hosting[smart-health-tracker-2b2a9]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/smart-health-tracker-2b2a9/overview
+[info] Hosting URL: https://smart-health-tracker-2b2a9.web.app
+[debug] [2025-11-16T11:26:03.926Z] Error: Timed out.
+    at Timeout.<anonymous> (C:\Users\user\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
